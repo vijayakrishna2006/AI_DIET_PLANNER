@@ -1,0 +1,5 @@
+{
+  "name": "AI-Diet Planner Portfolio",
+  "description": "A modern portfolio website for the AI-Diet Planner for Diabetic Patients mini-project, featuring personalized nutrition management insights, design thinking stages, and future enhancements.",
+  "requestFramePermissions": ["camera", "microphone"]
+}

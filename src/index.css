@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --color-primary-blue: #007BFF;
+  --color-primary-green: #28A745;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans bg-white text-slate-900;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.timeline-dot {
+  @apply w-4 h-4 rounded-full bg-primary-green relative z-10;
+}
+
+.timeline-line {
+  @apply absolute top-1/2 left-0 w-full h-0.5 bg-slate-200 -translate-y-1/2;
+}
